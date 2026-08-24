@@ -2,18 +2,103 @@
     <link rel="stylesheet" id="stylesheet" href="custommonsters_light.css">
     <link rel="icon" href="https://avatars.githubusercontent.com/u/204924672?v=4">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- imports and visual stuff -->
+    <script> 
+
+    function switchDisplay(el) {
+        el.innerHTML = el.innerHTML == "Dark Mode" ? "Light Mode" : "Dark Mode";
+        s = document.getElementById("stylesheet");
+
+        // make different stylesheet once I'm completely done
+        // if (s.getAttribute("class") == "page") {
+        //     s.href = s.href.includes("custommonsters_light.css") ? "../custommonsters_dark.css" : "../custommonsters_light.css";
+        // } else {
+        //     s.href = s.href.includes("custommonsters_light.css") ? "custommonsters_dark.css" : "custommonsters_light.css";
+        // }
+        
+    }
+    </script>
 </head>
 <body onload="">
 <div id="selector"></div>
 <button id="displaymode">Dark Mode</button>
-<div id="monster-desc">
-    <img id="monster-gif" style="width:100%" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></img>
+<div class="left">
+    <textarea id="input">{
+    "dungeons": [
+        {
+            "name":"Upper Mines",
+            "votes": {
+                "sapling": 8,
+                "mushroom": 5,
+                "rockclod": 4,
+                "enchantern": 5,
+                "sapling_cool": 3,
+                "copperclod": 3,
+                "mimic": 1
+            }
+        },
+        {
+            "name":"The Tide Caverns",
+            "votes": {
+                "sapling_blue": 5,
+                "mushroom_green": 5,
+                "rockclod_blue": 5,
+                "enchantern_blue": 5,
+                "ironclod": 3,
+                "stalagmite": 3,
+                "bat": 3,
+                "mimic": 1
+            }
+        },
+        {
+            "name":"Deep Earth",
+            "votes": {
+                "sapling_purple": 5,
+                "mushroom_blue": 5,
+                "rockclod_green": 4,
+                "silverclod": 3,
+                "stalagmite_green": 3,
+                "bat_blue": 3,
+                "mimic": 1
+            }
+        },
+        {
+            "name":"The Lava Caves",
+            "votes": {
+                "spirit": 5,
+                "cat": 5,
+                "sapling_orange": 4,
+                "mushroom_purple": 4,
+                "rockclod_red": 3,
+                "goldclod": 2,
+                "stalagmite_purple": 3,
+                "mimic": 1
+            }
+        },
+        {
+            "name":"Ancient Ruins",
+            "votes": {
+                "rock_stack": 5,
+                "sapling_pink": 7,
+                "spirit_purple": 5,
+                "tome": 5,
+                "cat_void": 4,
+                "mimic": 1
+            }
+        }
+    ]
+}</textarea>
 </div>
-<div id="preset-selector"></div>
+<div id="preset-selector">
+    <abbr id="monster-desc">
+        <img id="monster-gif" style="width:100%" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></img>
+    </abbr>
+</div>
 <div id="export"></div>
 <div id="footer">
     <p><i>Report issues over at <a href="https://github.com/FoMTinkering/CustomMonsters/issues">https://github.com/FoMTinkering/CustomMonsters/issues</a>.</i></p>
 </div>
-<script type="module" src="common.js"></script>
+<script type="module" src="monsterSelector.js"></script>
+<script type="module" src="monsterExporter.js"></script>
 </body>
-

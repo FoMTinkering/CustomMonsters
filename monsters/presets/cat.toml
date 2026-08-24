@@ -1,0 +1,76 @@
+
+[cursed_cat]
+hp = 120
+damage = 35
+essence = 15
+coin_count = [ 6, 10 ]
+aggro_radius = 384
+charge_range = 64
+attack_movement_speed = 6
+attack_movement_deccel = 0.2
+attack_movement_gate = 2
+attack_movement_gate_deccel = 0.2
+attack_stall_duration = [ 60, 60 ]
+
+  [[cursed_cat.drops]]
+  item = "glass"
+  chance = 70
+  count_range = [ 3, 5 ]
+
+  [[cursed_cat.drops]]
+  item = "ore_stone"
+  chance = 70
+  count_range = [ 3, 5 ]
+
+  [[cursed_cat.drops]]
+  item = "obsidian"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[cursed_cat.drops]]
+  cosmetic = "head_lava_cat_hat"
+  chance = 5
+
+[cursed_cat.sprites.idle]
+north = "spr_monster_cat_main_idle_north"
+south = "spr_monster_cat_main_idle_south"
+
+[cursed_cat.sprites.acknowledgment]
+north = "spr_monster_cat_main_acknowledgement_north"
+south = "spr_monster_cat_main_acknowledgement_south"
+
+[cursed_cat.sprites.walk]
+north = "spr_monster_cat_main_walk_north"
+south = "spr_monster_cat_main_walk_south"
+
+[cursed_cat.sprites.windup]
+north = "spr_monster_cat_main_windup_north"
+south = "spr_monster_cat_main_windup_south"
+
+[cursed_cat.sprites.attack]
+north = "spr_monster_cat_main_attack_north"
+south = "spr_monster_cat_main_attack_south"
+
+[cursed_cat.sprites.hurt]
+north = "spr_monster_cat_main_hurt_north"
+south = "spr_monster_cat_main_hurt_south"
+
+[cursed_cat.sprites.dying]
+north = "spr_monster_cat_main_hurt_north"
+south = "spr_monster_cat_main_hurt_south"
+
+[cursed_cat.sprites.tired]
+north = "spr_monster_cat_main_idle_north"
+south = "spr_monster_cat_main_idle_south"
+
+[cursed_cat.sprites.misc]
+rock_particle = "spr_part_rockclod_projectile"
+lava_bits = "spr_part_lava_cat_bits_lava"
+lava_bits_transition = "spr_part_lava_cat_bits_transition"
+lava_bits_stone = "spr_part_lava_cat_bits_stone"
+petrified_hurt_north = "spr_monster_cat_petrified_attack_north"
+petrified_hurt_south = "spr_monster_cat_petrified_attack_south"
+
+[cursed_cat.sprites.petrified]
+north = "spr_monster_cat_petrified_walk_north"
+south = "spr_monster_cat_petrified_walk_south"

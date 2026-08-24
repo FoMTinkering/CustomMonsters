@@ -1,0 +1,75 @@
+
+[hellspirit]
+hp = 160
+damage = 28
+essence = 15
+coin_count = [ 6, 10 ]
+teleport_duration = [ 5, 6 ]
+teleport_distance_from_player = [ 1, 5 ]
+projectile_life_time = [ 2_400, 4_000 ]
+projectile_turn_rate = 10
+projectile_speed = 0.8
+projectile_damage = 30
+speed = 5
+idle_duration = [ 1, 2 ]
+tired_duration = [ 1, 2 ]
+
+  [[hellspirit.drops]]
+  item = "basic_wood"
+  chance = 70
+  count_range = [ 3, 5 ]
+
+  [[hellspirit.drops]]
+  item = "peat"
+  chance = 70
+  count_range = [ 1, 1 ]
+
+  [[hellspirit.drops]]
+  item = "monster_core"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[hellspirit.drops]]
+  cosmetic = "head_flame_spirit_hat"
+  chance = 5
+
+[hellspirit.sprites.idle]
+south = "spr_monster_flame_spirit_main_idle_south"
+north = "spr_monster_flame_spirit_main_idle_south"
+
+[hellspirit.sprites.recovery]
+south = "spr_monster_flame_spirit_main_idle_south"
+north = "spr_monster_flame_spirit_main_idle_south"
+
+[hellspirit.sprites.teleport]
+south = "spr_monster_flame_spirit_main_disappear_south"
+north = "spr_monster_flame_spirit_main_disappear_south"
+
+[hellspirit.sprites.windup]
+south = "spr_monster_flame_spirit_main_windup_south"
+north = "spr_monster_flame_spirit_main_windup_south"
+
+[hellspirit.sprites.attack]
+south = "spr_monster_flame_spirit_main_attack_south"
+north = "spr_monster_flame_spirit_main_attack_south"
+
+[hellspirit.sprites.tired]
+south = "spr_monster_flame_spirit_main_idle_south"
+north = "spr_monster_flame_spirit_main_idle_south"
+
+[hellspirit.sprites.dying]
+south = "spr_monster_flame_spirit_main_hurt_south"
+north = "spr_monster_flame_spirit_main_hurt_south"
+
+[hellspirit.sprites.hurt]
+south = "spr_monster_flame_spirit_main_hurt_south"
+north = "spr_monster_flame_spirit_main_hurt_south"
+
+[hellspirit.sprites.acknowledgment]
+south = "spr_monster_flame_spirit_main_alert_south"
+north = "spr_monster_flame_spirit_main_alert_south"
+
+[hellspirit.sprites.misc]
+teleport_in = "spr_monster_flame_spirit_main_appear_south"
+teleport_out = "spr_monster_flame_spirit_main_disappear_south"
+projectile = "spr_monster_flame_spirit_projectile_main"
