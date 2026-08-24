@@ -32,7 +32,7 @@ var defaultMonsters = {
     "mimic":"https://fieldsofmistria.wiki.gg/images/Mimic_main.png?e605a6&format=original",
     "enchantern_blue":"https://fieldsofmistria.wiki.gg/images/Enchantern_blue.png?6e884d&format=original",
     "stalagmite":"https://fieldsofmistria.wiki.gg/images/Stalagmite_blue.png?6cce80&format=original",
-    "stalagmite_green":"https://fieldsofmistria.wiki.gg/wiki/File:Stalagmite_green.png",
+    "stalagmite_green":"https://fieldsofmistria.wiki.gg/images/Stalagmite_green.png?c8f25f&format=original",
     "stalagmite_purple":"https://fieldsofmistria.wiki.gg/images/Stalagmite_purple.png?4e4252&format=original",
     "sapling":"https://fieldsofmistria.wiki.gg/images/Sapling_main.png?7b5720&format=original",
     "sapling_cool":"https://fieldsofmistria.wiki.gg/images/Sapling_cool.png?3531cb&format=original",
@@ -218,12 +218,8 @@ Object.keys(monsterTypes).forEach((monsterType) => {
                 monsterPreset.style.backgroundSize = "200px";
             } else if (Object.keys(defaultMonsters).includes(presetName)) {
                 monsterPreset.style.backgroundImage = `url("${defaultMonsters[presetName]}")`
-                if (["bat", "cat", "rock_stack", "spirit", "tome"].includes(monsterType))
-                    monsterPreset.style.backgroundSize = '100px';
             } else {
                 monsterPreset.style.backgroundImage = `url("${monsterTypes[monsterType]}")`
-                if (["bat", "cat", "rock_stack", "spirit", "tome"].includes(monsterType))
-                    monsterPreset.style.backgroundSize = '100px';
 
             }
         }
@@ -246,9 +242,6 @@ Object.keys(monsterTypes).forEach((monsterType) => {
     monsterTypeDiv.setAttribute("monsterName", monsterType);
     monsterTypeDiv.style.backgroundImage = `url("${monsterTypes[monsterType]}")`;
     monsterTypeDiv.addEventListener("click", loadPresets);
-    // for some reason the bat, cat, spirit and tome sprites on the wiki are a bit small
-    if (["bat", "cat", "rock_stack", "spirit", "tome"].includes(monsterType))
-        monsterTypeDiv.style.backgroundSize = '100px';
     monsterTypeSelect.appendChild(monsterTypeDiv);
 });
 
