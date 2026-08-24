@@ -1,0 +1,133 @@
+
+[hayden]
+hp = 24
+damage = 10
+essence = 5
+coin_count = [ 1, 5 ]
+
+  [[hayden.drops]]
+  item = "sap"
+  chance = 70
+
+  [[hayden.drops]]
+  item = "monster_fang"
+  chance = 30
+
+  [[hayden.drops]]
+  cosmetic = "head_sapling_hat"
+  chance = 5
+
+[hayden.sprites.idle]
+north = "spr_npc_hayden_specialanimation_spring_ride_idle_1_north"
+south = "spr_npc_hayden_specialanimation_spring_ride_idle_1_south"
+
+[hayden.sprites.acknowledgment]
+north = "spr_npc_hayden_specialanimation_spring_ride_jump_south"
+south = "spr_npc_hayden_specialanimation_spring_ride_jump_south"
+
+[hayden.sprites.walk]
+north = "spr_npc_hayden_specialanimation_spring_ride_walk_north"
+south = "spr_npc_hayden_specialanimation_spring_ride_walk_east"
+
+[hayden.sprites.windup]
+north = "spr_npc_hayden_specialanimation_spring_ride_run_east"
+south = "spr_npc_hayden_specialanimation_spring_ride_run_east"
+
+[hayden.sprites.attack]
+north = "spr_npc_hayden_specialanimation_spring_ride_jump_east"
+south = "spr_npc_hayden_specialanimation_spring_ride_jump_east"
+
+[hayden.sprites.tired]
+north = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+south = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+
+[hayden.sprites.hurt]
+north = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+south = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+
+[hayden.sprites.splitting]
+north = "spr_monster_sapling_main_hurt_north"
+south = "spr_monster_sapling_main_hurt_south"
+
+[hayden.sprites.dying]
+north = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+south = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+
+[hayden.sprites.misc]
+idle_variant = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+landing_north = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+landing_south = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+sap_particle = "spr_part_sapling_bits"
+hit_back_north = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+hit_back_south = "spr_npc_hayden_specialanimation_spring_ride_idle_2_east"
+
+[sapma]
+hp = 1
+damage = 44
+essence = 20
+speed = 8
+attack_radius = 60
+max_jump_radius = 780
+sap_children_birth_timer = 1
+sap_children_birth_distance = 1
+sap_children = 20
+sap_children_species = "sapling_orange"
+free_fly = true
+
+  [[sapma.drops]]
+  item = "sap"
+  chance = 70
+  count_range = [ 1, 3 ]
+
+  [[sapma.drops]]
+  item = "monster_fang"
+  chance = 30
+  count_range = [ 1, 3 ]
+
+  [[sapma.drops]]
+  cosmetic = "head_sapling_hat"
+  chance = 5
+
+[sapma.sprites.idle]
+north = "spr_monster_sapling_orange_main_idle_north"
+south = "spr_monster_sapling_orange_main_idle_south"
+
+[sapma.sprites.acknowledgment]
+north = "spr_monster_sapling_orange_main_alert_north"
+south = "spr_monster_sapling_orange_main_alert_south"
+
+[sapma.sprites.walk]
+north = "spr_monster_sapling_orange_main_walk_north"
+south = "spr_monster_sapling_orange_main_walk_south"
+
+[sapma.sprites.windup]
+north = "spr_monster_sapling_orange_main_windup_north"
+south = "spr_monster_sapling_orange_main_windup_south"
+
+[sapma.sprites.attack]
+north = "spr_monster_sapling_orange_main_attack_jump_south"
+south = "spr_monster_sapling_orange_main_attack_jump_south"
+
+[sapma.sprites.tired]
+north = "spr_monster_sapling_orange_main_tired_north"
+south = "spr_monster_sapling_orange_main_tired_south"
+
+[sapma.sprites.hurt]
+north = "spr_monster_sapling_orange_main_hurt_north"
+south = "spr_monster_sapling_orange_main_hurt_south"
+
+[sapma.sprites.dying]
+north = "spr_monster_sapling_orange_main_death_south"
+south = "spr_monster_sapling_orange_main_death_south"
+
+[sapma.sprites.splitting]
+north = "spr_monster_sapling_orange_main_split_south"
+south = "spr_monster_sapling_orange_main_split_south"
+
+[sapma.sprites.misc]
+idle_variant = "spr_monster_sapling_orange_main_idle_2_south"
+landing_north = "spr_monster_sapling_orange_main_land_north"
+landing_south = "spr_monster_sapling_orange_main_land_south"
+sap_particle = "spr_part_sapling_orange_bits"
+hit_back_north = "spr_monster_sapling_orange_main_hit_back_south"
+hit_back_south = "spr_monster_sapling_orange_main_hit_back_south"

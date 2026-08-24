@@ -1,0 +1,123 @@
+
+[goofy_bat]
+hp = 32
+speed = 0.1
+flee_speed = 4
+attack_duration = [ 1, 2 ]
+damage = 18
+essence = 15
+variant_attack = false
+
+  [[goofy_bat.drops]]
+  item = "essence_drop"
+  chance = 70
+  count_range = [ 1, 1 ]
+
+  [[goofy_bat.drops]]
+  item = "monster_wing"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[goofy_bat.drops]]
+  cosmetic = "head_essence_bat_hat"
+  chance = 5
+
+[goofy_bat.sprites.idle]
+north = "spr_monster_essence_bat_main_idle_north"
+south = "spr_monster_essence_bat_main_idle_south"
+
+[goofy_bat.sprites.acknowledgment]
+north = "spr_monster_essence_bat_main_alert_north"
+south = "spr_monster_essence_bat_main_alert_south"
+
+[goofy_bat.sprites.walk]
+north = "spr_monster_essence_bat_main_fly_north"
+south = "spr_monster_essence_bat_main_fly_south"
+
+[goofy_bat.sprites.windup]
+north = "spr_monster_essence_bat_main_windup_north"
+south = "spr_monster_essence_bat_main_windup_south"
+
+[goofy_bat.sprites.attack]
+north = "spr_monster_essence_bat_main_attack_north"
+south = "spr_monster_essence_bat_main_attack_south"
+
+[goofy_bat.sprites.hurt]
+north = "spr_monster_essence_bat_main_hurt_north"
+south = "spr_monster_essence_bat_main_hurt_south"
+
+[goofy_bat.sprites.dying]
+north = "spr_monster_essence_bat_main_hurt_north"
+south = "spr_monster_essence_bat_main_hurt_south"
+
+[goofy_bat.sprites.flee]
+north = "spr_monster_essence_bat_main_fly_north"
+south = "spr_monster_essence_bat_main_fly_south"
+
+[goofy_bat.sprites.misc]
+breath_east = "spr_fx_monster_essence_bat_breath_windup_east"
+breath_west = "spr_fx_monster_essence_bat_breath_windup_west"
+breath_north = "spr_fx_monster_essence_bat_breath_windup_north"
+breath_south = "spr_fx_monster_essence_bat_breath_windup_south"
+
+[tab]
+hp = 32
+damage = 18
+essence = 15
+speed = -1
+flee_speed = -1
+attack_duration = [ 10, 20 ]
+windup_duration = [ 10, 20 ]
+variant_attack = false
+
+  [[tab.drops]]
+  item = "essence_drop"
+  chance = 70
+  count_range = [ 1, 1 ]
+
+  [[tab.drops]]
+  item = "monster_wing"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[tab.drops]]
+  cosmetic = "head_essence_bat_hat"
+  chance = 5
+
+[tab.sprites.idle]
+north = "spr_monster_essence_bat_main_idle_north"
+south = "spr_monster_essence_bat_main_idle_south"
+
+[tab.sprites.acknowledgment]
+north = "spr_monster_essence_bat_main_alert_north"
+south = "spr_monster_essence_bat_main_alert_south"
+
+[tab.sprites.walk]
+north = "spr_monster_essence_bat_main_fly_north"
+south = "spr_monster_essence_bat_main_fly_south"
+
+[tab.sprites.windup]
+north = "spr_monster_essence_bat_main_windup_north"
+south = "spr_monster_essence_bat_main_windup_south"
+
+[tab.sprites.attack]
+north = "spr_monster_essence_bat_main_attack_north"
+south = "spr_monster_essence_bat_main_attack_south"
+
+[tab.sprites.hurt]
+north = "spr_monster_essence_bat_main_hurt_north"
+south = "spr_monster_essence_bat_main_hurt_south"
+
+[tab.sprites.dying]
+north = "spr_monster_essence_bat_main_hurt_north"
+south = "spr_monster_essence_bat_main_hurt_south"
+
+[tab.sprites.flee]
+north = "spr_monster_essence_bat_main_fly_north"
+south = "spr_monster_essence_bat_main_fly_south"
+
+[tab.sprites.misc]
+breath_east = "spr_fx_monster_essence_bat_breath_windup_east"
+breath_west = "spr_fx_monster_essence_bat_breath_windup_west"
+breath_north = "spr_fx_monster_essence_bat_breath_windup_north"
+breath_south = "spr_fx_monster_essence_bat_breath_windup_south"

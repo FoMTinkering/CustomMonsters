@@ -1,0 +1,144 @@
+[[biomes]]
+[biomes.MOMIidentify]
+name = "Upper Mines"
+
+[biomes.votes]
+[[biomes.votes.enemy]]
+object = "killerclod"
+votes = 1
+
+[[biomes]]
+[biomes.MOMIidentify]
+name = "The Tide Caverns"
+
+[biomes.votes]
+[[biomes.votes.enemy]]
+object = "sapling_blue"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "mushroom_green"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "rockclod_blue"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "enchantern_blue"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "ironclod"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "stalagmite"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "bat"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "mimic"
+votes = 1
+
+[[biomes]]
+[biomes.MOMIidentify]
+name = "Deep Earth"
+
+[biomes.votes]
+[[biomes.votes.enemy]]
+object = "sapling_purple"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "mushroom_blue"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "rockclod_green"
+votes = 4
+
+[[biomes.votes.enemy]]
+object = "silverclod"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "stalagmite_green"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "bat_blue"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "mimic"
+votes = 1
+
+[[biomes]]
+[biomes.MOMIidentify]
+name = "The Lava Caves"
+
+[biomes.votes]
+[[biomes.votes.enemy]]
+object = "spirit"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "cat"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "sapling_orange"
+votes = 4
+
+[[biomes.votes.enemy]]
+object = "mushroom_purple"
+votes = 4
+
+[[biomes.votes.enemy]]
+object = "rockclod_red"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "goldclod"
+votes = 2
+
+[[biomes.votes.enemy]]
+object = "stalagmite_purple"
+votes = 3
+
+[[biomes.votes.enemy]]
+object = "mimic"
+votes = 1
+
+[[biomes]]
+[biomes.MOMIidentify]
+name = "Ancient Ruins"
+
+[biomes.votes]
+[[biomes.votes.enemy]]
+object = "rock_stack"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "sapling_pink"
+votes = 7
+
+[[biomes.votes.enemy]]
+object = "spirit_purple"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "tome"
+votes = 5
+
+[[biomes.votes.enemy]]
+object = "cat_void"
+votes = 4
+
+[[biomes.votes.enemy]]
+object = "mimic"
+votes = 1

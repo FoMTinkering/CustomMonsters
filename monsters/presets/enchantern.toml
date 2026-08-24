@@ -1,0 +1,217 @@
+
+[aggressive_lamp]
+hp = 24
+damage = 12
+essence = 5
+windup = [ 10, 20 ]
+flee_timer = [ 10, 20 ]
+charge_speed = 2
+flee_speed = 5
+coin_count = [ 1, 5 ]
+electrocute_kind = "yellow"
+drops_balls = false
+
+  [[aggressive_lamp.drops]]
+  item = "glass"
+  chance = 70
+  count_range = [ 1, 1 ]
+
+  [[aggressive_lamp.drops]]
+  item = "monster_core"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[aggressive_lamp.drops]]
+  cosmetic = "head_enchantern_hat"
+  chance = 5
+
+[aggressive_lamp.sprites.idle]
+north = "spr_monster_enchantern_off_idle_north"
+south = "spr_monster_enchantern_off_idle_south"
+
+[aggressive_lamp.sprites.acknowledgment]
+north = "spr_monster_enchantern_off_alert_north"
+south = "spr_monster_enchantern_off_alert_south"
+
+[aggressive_lamp.sprites.flicker_on]
+north = "spr_monster_enchantern_state_transition_main_on_north"
+south = "spr_monster_enchantern_state_transition_main_on_south"
+
+[aggressive_lamp.sprites.charge]
+north = "spr_monster_enchantern_on_charge_north"
+south = "spr_monster_enchantern_on_charge_south"
+
+[aggressive_lamp.sprites.flee]
+north = "spr_monster_enchantern_off_flee_north"
+south = "spr_monster_enchantern_off_flee_south"
+
+[aggressive_lamp.sprites.go_home]
+north = "spr_monster_enchantern_off_walk_north"
+south = "spr_monster_enchantern_off_walk_south"
+
+[aggressive_lamp.sprites.hurt]
+north = "spr_monster_enchantern_off_hurt_north"
+south = "spr_monster_enchantern_off_hurt_south"
+
+[aggressive_lamp.sprites.dying]
+north = "spr_monster_enchantern_off_death_south"
+south = "spr_monster_enchantern_off_death_south"
+
+[aggressive_lamp.sprites.misc]
+static_effect = "spr_fx_monster_enchantern_static"
+charge = "spr_fx_monster_enchantern_charge"
+charge_off_north = "spr_monster_enchantern_off_charge_north"
+charge_off_south = "spr_monster_enchantern_off_charge_south"
+attack_north = "spr_monster_enchantern_on_attack_north"
+attack_south = "spr_monster_enchantern_on_attack_south"
+gibs = "spr_part_enchantern_bits"
+proj_mask_index = "spr_monster_enchantern_projectile_main_loop"
+proj_main_start = "spr_monster_enchantern_floor_ball_main_start"
+proj_main_loop = "spr_monster_enchantern_floor_ball_main_loop"
+proj_main_fizzle = "spr_monster_enchantern_floor_ball_main_fizzle"
+
+[a_moths_dream]
+hp = 24
+damage = 12
+essence = 5
+projectile_timer = [ 6_000, 12_000 ]
+attack_radius = 384
+coin_count = [ 1, 5 ]
+electrocute_kind = "yellow"
+drops_balls = true
+
+  [[a_moths_dream.drops]]
+  item = "glass"
+  chance = 70
+  count_range = [ 1, 1 ]
+
+  [[a_moths_dream.drops]]
+  item = "monster_core"
+  chance = 30
+  count_range = [ 1, 1 ]
+
+  [[a_moths_dream.drops]]
+  cosmetic = "head_enchantern_hat"
+  chance = 5
+
+[a_moths_dream.sprites.idle]
+north = "spr_monster_enchantern_off_idle_north"
+south = "spr_monster_enchantern_off_idle_south"
+
+[a_moths_dream.sprites.acknowledgment]
+north = "spr_monster_enchantern_off_alert_north"
+south = "spr_monster_enchantern_off_alert_south"
+
+[a_moths_dream.sprites.flicker_on]
+north = "spr_monster_enchantern_state_transition_main_on_north"
+south = "spr_monster_enchantern_state_transition_main_on_south"
+
+[a_moths_dream.sprites.charge]
+north = "spr_monster_enchantern_on_charge_north"
+south = "spr_monster_enchantern_on_charge_south"
+
+[a_moths_dream.sprites.flee]
+north = "spr_monster_enchantern_off_flee_north"
+south = "spr_monster_enchantern_off_flee_south"
+
+[a_moths_dream.sprites.go_home]
+north = "spr_monster_enchantern_off_walk_north"
+south = "spr_monster_enchantern_off_walk_south"
+
+[a_moths_dream.sprites.hurt]
+north = "spr_monster_enchantern_off_hurt_north"
+south = "spr_monster_enchantern_off_hurt_south"
+
+[a_moths_dream.sprites.dying]
+north = "spr_monster_enchantern_off_death_south"
+south = "spr_monster_enchantern_off_death_south"
+
+[a_moths_dream.sprites.misc]
+static_effect = "spr_fx_monster_enchantern_static"
+charge = "spr_fx_monster_enchantern_charge"
+charge_off_north = "spr_monster_enchantern_off_charge_north"
+charge_off_south = "spr_monster_enchantern_off_charge_south"
+attack_north = "spr_monster_enchantern_on_attack_north"
+attack_south = "spr_monster_enchantern_on_attack_south"
+gibs = "spr_part_enchantern_bits"
+proj_mask_index = "spr_monster_enchantern_projectile_main_loop"
+proj_main_start = "spr_monster_enchantern_floor_ball_main_start"
+proj_main_loop = "spr_monster_enchantern_floor_ball_main_loop"
+proj_main_fizzle = "spr_monster_enchantern_floor_ball_main_fizzle"
+
+[electric_chicken]
+hp = 24
+damage = 12
+essence = 5
+coin_count = [ 1, 5 ]
+electrocute_kind = "yellow"
+drops_balls = false
+
+  [[electric_chicken.drops]]
+  item = "egg"
+  chance = 85
+  count_range = [ 1, 1 ]
+
+  [[electric_chicken.drops]]
+  item = "golden_egg"
+  chance = 1
+  count_range = [ 1, 1 ]
+
+[electric_chicken.sprites.idle]
+north = "spr_animal_chicken_basic_female_idle_north"
+south = "spr_animal_chicken_basic_female_idle_south"
+
+[electric_chicken.sprites.acknowledgment]
+north = "spr_animal_chicken_basic_female_jump_north"
+south = "spr_animal_chicken_basic_female_jump_south"
+
+[electric_chicken.sprites.flicker_on]
+north = "spr_animal_chicken_basic_female_idle_north"
+south = "spr_animal_chicken_basic_female_idle_south"
+
+[electric_chicken.sprites.charge]
+north = "spr_animal_chicken_summer_female_jump_north"
+south = "spr_animal_chicken_summer_female_jump_south"
+
+[electric_chicken.sprites.flee]
+north = "spr_animal_chicken_basic_female_walk_north"
+south = "spr_animal_chicken_basic_female_walk_south"
+
+[electric_chicken.sprites.go_home]
+north = "spr_animal_chicken_basic_female_walk_north"
+south = "spr_animal_chicken_basic_female_walk_south"
+
+[electric_chicken.sprites.hurt]
+north = "spr_animal_chicken_basic_female_flap_east"
+south = "spr_animal_chicken_basic_female_flap_east"
+
+[electric_chicken.sprites.dying]
+north = "spr_animal_chicken_basic_female_sleep_east"
+south = "spr_animal_chicken_basic_female_sleep_east"
+
+[electric_chicken.sprites.misc]
+static_effect = "spr_fx_monster_enchantern_static"
+charge = "spr_fx_monster_enchantern_charge"
+charge_off_north = "spr_animal_chicken_basic_female_jump_north"
+charge_off_south = "spr_animal_chicken_basic_female_jump_south"
+attack_north = "spr_animal_chicken_summer_female_jump_north"
+attack_south = "spr_animal_chicken_summer_female_jump_south"
+gibs = "spr_part_enchantern_bits"
+proj_mask_index = "spr_monster_enchantern_projectile_main_loop"
+proj_main_start = "spr_monster_enchantern_floor_ball_main_start"
+proj_main_loop = "spr_monster_enchantern_floor_ball_main_loop"
+proj_main_fizzle = "spr_monster_enchantern_floor_ball_main_fizzle"
+
+  [electric_chicken.tango]
+  flicker_on = "SoundEffects/Animals/ChickenAAmbient"
+  dying = "SoundEffects/Animals/ChickenUpsetReact"
+
+    [electric_chicken.tango.misc]
+    active_footstep = "SoundEffects/Animals/ChickenHenriettaAmbient"
+    inactive_footstep = "SoundEffects/Animals/ChickenBAmbient"
+    active_loop = "SoundEffects/Animals/ChickenHenriettaCutscene"
+    wind_down = "SoundEffects/Animals/ChickenBAmbient"
+    turn_off = "SoundEffects/Animals/ChickenUpsetReact"
+    spawn_orb = "SoundEffects/Animals/ChickenAAmbient"
+    weak_damage = "SoundEffects/Animals/ChickenUpsetReact"
+    strong_damage = "SoundEffects/Animals/ChickenUpsetReact"
